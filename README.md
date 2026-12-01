@@ -43,14 +43,7 @@ Seeking a **SOC Analyst L1 / Cybersecurity Analyst** role.
 
 ## Featured Project
 
-### 🔎 Exposed Ports Discovery Tool
-**Graduation Project · Python**
 
-A multithreaded network port scanner with a Tkinter GUI, built to identify and analyze exposed ports on target systems.
-
-`Python` `Tkinter` `TCP/IP` `Networking` `Multithreading`
-
-[**View Repository →**](https://github.com/iiBk001/ExposedPortDiscovery)
 
 ---
 
