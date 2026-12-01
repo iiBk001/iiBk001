@@ -43,6 +43,11 @@ Seeking a **SOC Analyst L1 / Cybersecurity Analyst** role.
 
 ## Featured Project
 
+### [PortSkanner](https://github.com/iiBk001/PortSkanner)
+Multithreaded TCP port scanner and exposure checker built in Python (graduation project). Scans hosts or whole ranges, lists listening services, flags high-risk open ports, and helps review firewall rules.
+
+`Python` `Networking` `Port Scanning` `Network Security`
+
 
 
 ---
